@@ -36,9 +36,8 @@ Siga os passos abaixo:
 1. **Clone este repositório** para a sua máquina utilizando o terminal:
    ```bash
    git clone https://github.com/wsmichelly/Triagem-Doa-o-Sangue.git
-
-
-   ##  Autor
+   
+*   ##  Autor
 
 Desenvolvido por **Michelly Rodrigues**. Se quiser trocar uma ideia sobre o projeto ou sobre saúde digital, vamos nos conectar!
 
